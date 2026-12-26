@@ -1,0 +1,83 @@
+{
+ "cellW": 36,
+ "cellH": 36,
+ "frames": 16,
+ "fps": 15,
+ "perRow": 1,
+ "people": 6,
+ "width": 576,
+ "height": 216,
+ "source": "Tenor GIFs, backgrounds removed",
+ "gifs": [
+  [
+   "https://media.tenor.com/Bb7ddBamM6IAAAAC/orca-whale.gif",
+   6,
+   61,
+   0
+  ],
+  [
+   "https://media.tenor.com/Bb7ddBamM6IAAAAC/orca-whale.gif",
+   6,
+   61,
+   1
+  ],
+  [
+   "https://media.tenor.com/Bb7ddBamM6IAAAAC/orca-whale.gif",
+   6,
+   61,
+   2
+  ],
+  [
+   "https://media.tenor.com/i1968Ahi35YAAAAC/tongue-wagging-whale-freaky-whale.gif",
+   0,
+   30,
+   0
+  ],
+  [
+   "https://media.tenor.com/ShJR-vvp8UUAAAAC/orca-tongue.gif",
+   0,
+   56,
+   0
+  ],
+  [
+   "https://media.tenor.com/usTnHB_rLMgAAAAC/orca-killer-whale.gif",
+   77,
+   102,
+   0
+  ]
+ ],
+ "rates": [
+  15.027,
+  15.027,
+  15.027,
+  10.0,
+  12.017,
+  25.0
+ ],
+ "body": [
+  [
+   0.72,
+   1.0
+  ],
+  [
+   0.72,
+   1.0
+  ],
+  [
+   0.72,
+   1.0
+  ],
+  [
+   0.72,
+   1.0
+  ],
+  [
+   0.72,
+   1.0
+  ],
+  [
+   0.72,
+   1.0
+  ]
+ ]
+}
